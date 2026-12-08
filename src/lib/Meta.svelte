@@ -23,6 +23,9 @@
     content={pageTitle}
   />
   <meta property="og:description" content={pageDescription} />
-  <meta property="og:image" content={ogImage} />
+  <meta
+    property="og:image"
+    content={new URL(ogImage, "https://openmoq.org").href}
+  />
   <meta property="og:type" content="website" />
 </svelte:head>

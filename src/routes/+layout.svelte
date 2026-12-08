@@ -20,6 +20,9 @@
   <meta name="apple-mobile-web-app-title" content="OpenMOQ" />
   <link rel="manifest" href={siteWebmanifest} />
   <link rel="icon" href={favicon} />
+  <!-- eslint-disable-next-line svelte/no-at-html-tags -- static JSON-LD; Svelte cannot render a <script> tag otherwise -->
+  {@html `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"OpenMOQ Software Consortium","alternateName":"OpenMOQ","url":"https://openmoq.org/","sameAs":["https://github.com/openmoq"]}<` +
+    `/script>`}
 </svelte:head>
 
 <Meta
