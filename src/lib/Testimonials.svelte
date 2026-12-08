@@ -68,7 +68,11 @@
     <CarouselSlide>
       <div class="item">
         {#if item.photo}
-          <enhanced:img src={item.photo} alt="Will Law, Akamai" class="photo" />
+          <enhanced:img
+            src={item.photo}
+            alt="{item.name}, {item.company}"
+            class="photo"
+          />
         {/if}
         <figure class="figure">
           <Text tag="blockquote" color="light" size={15} weight={400}>
