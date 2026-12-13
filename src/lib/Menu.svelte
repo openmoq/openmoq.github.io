@@ -16,6 +16,7 @@
 
   const externalLinks = [
     { label: "Demos", href: external.demos },
+    { label: "moqx relay", href: external.moqx },
     { label: "GitHub", href: external.github, icon: githubIcon },
   ];
 
