@@ -194,7 +194,7 @@
 
     .links {
       flex-direction: row;
-      gap: 40px;
+      gap: 30px;
       position: absolute;
       top: 50%;
       left: 50%;
