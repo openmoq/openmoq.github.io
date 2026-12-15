@@ -16,6 +16,7 @@
 
   const externalLinks = [
     { label: "Demos", href: external.demos },
+    { label: "moqx", href: external.moqx },
     { label: "GitHub", href: external.github, icon: githubIcon },
   ];
 
@@ -193,7 +194,7 @@
 
     .links {
       flex-direction: row;
-      gap: 40px;
+      gap: 30px;
       position: absolute;
       top: 50%;
       left: 50%;
