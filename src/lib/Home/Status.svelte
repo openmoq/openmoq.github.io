@@ -115,6 +115,7 @@
       object-fit: contain;
       object-position: center;
       opacity: 0.2;
+      pointer-events: none;
     }
   }
 </style>
