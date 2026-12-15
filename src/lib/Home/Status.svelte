@@ -2,6 +2,7 @@
   import Container from "$lib/Container.svelte";
   import Section from "$lib/Section.svelte";
   import Roadmap from "$lib/Roadmap.svelte";
+  import Text from "$lib/Text.svelte";
   import Title from "$lib/Title.svelte";
 
   import linesImage from "$images/lines-2.svg";
@@ -57,9 +58,17 @@
             </Title>
           </Parallax>
 
-          <!-- <Text color="light" size={16} weight={400} maxWidth={360}>
-					Find us on <a href="#" class="link">GitHub</a> for technical discussions and contributions.
-				</Text> -->
+          <Text color="light" size={16} weight={400} maxWidth={360}>
+            The <a
+              href="https://github.com/openmoq/moqx"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link">moqx relay</a
+            > is on GitHub, with
+            <a href="https://openmoq.org/moqx/" rel="external" class="link"
+              >nightly performance results</a
+            >.
+          </Text>
         </div>
 
         <Roadmap items={roadmap} />
@@ -76,17 +85,17 @@
     gap: 40px;
   }
 
-  /* .link {
-		text-decoration: underline;
-		text-underline-offset: 3px;
-		text-decoration-thickness: 1px;
-		color: var(--color-yellow);
+  .link {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    color: var(--color-yellow);
 
-		&:hover,
-		&:focus {
-			text-decoration: none;
-		}
-	} */
+    &:hover,
+    &:focus {
+      text-decoration: none;
+    }
+  }
 
   .lines {
     display: none;
