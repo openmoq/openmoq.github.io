@@ -28,10 +28,6 @@ jobs:
         run: |
           npm run build
 
-      - name: Copy CNAME file
-        run: |
-          cp CNAME build/
-
       - name: Upload Artifacts
         uses: actions/upload-pages-artifact@v5
         with:

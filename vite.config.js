@@ -12,11 +12,6 @@ export default defineConfig({
       adapter: adapter({
         pages: 'build',
       }),
-      paths: {
-        base: /** @type {'' | `/${string}`} */ (
-          process.argv.includes('dev') ? '' : process.env.BASE_PATH || ''
-        )
-      },
       alias: {
         $lib: './src/lib',
         $assets: './src/assets',
