@@ -3,7 +3,7 @@
     color: "dark" | "light";
   }
 
-  let { color = "dark" } = $props();
+  let { color = "dark" }: Props = $props();
 </script>
 
 <hr class={["divider", color]} />

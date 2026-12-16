@@ -61,7 +61,7 @@
       {/if}
       {#if item.address}
         <div class="address">
-          {#each item.address as line}
+          {#each item.address as line (line)}
             <Text color="light" size={15} opacity={0.8}>{line}</Text>
           {/each}
         </div>

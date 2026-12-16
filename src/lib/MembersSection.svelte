@@ -1,8 +1,6 @@
 <script lang="ts">
   import Title from "#lib/Title.svelte";
   import Dot from "#lib/Dot.svelte";
-  import GridList from "#lib/GridList.svelte";
-  import GridListItem from "#lib/GridListItem.svelte";
 
   interface Props {
     title: string;
