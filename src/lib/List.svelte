@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Text from './Text.svelte';
+  import Text from "./Text.svelte";
 
   interface Props {
     data: readonly string[];
@@ -11,7 +11,9 @@
 <ul class="list">
   {#each data as item (item)}
     <li class="item">
-      <Text color="dark" tag="p" size={14} weight={400} opacity={0.8}>{item}</Text>
+      <Text color="dark" tag="p" size={14} weight={400} opacity={0.8}>
+        {item}
+      </Text>
     </li>
   {/each}
 </ul>
@@ -30,7 +32,7 @@
     position: relative;
 
     &:before {
-      content: '';
+      content: "";
       position: absolute;
       top: 8px;
       left: -14px;

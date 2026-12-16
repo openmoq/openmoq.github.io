@@ -11,12 +11,7 @@
     parallaxSpeed?: number;
     offset?: "middle" | "top";
     parallaxDirection?:
-      | "up"
-      | "down"
-      | "left"
-      | "right"
-      | "diagonal-up"
-      | "diagonal-down";
+      "up" | "down" | "left" | "right" | "diagonal-up" | "diagonal-down";
     children: Snippet;
   }
 
@@ -78,7 +73,7 @@
     // Apply boundary constraint
     const constrainedSpeed = Math.max(
       -maxMovement,
-      Math.min(maxMovement, speed)
+      Math.min(maxMovement, speed),
     );
 
     switch (parallaxDirection) {

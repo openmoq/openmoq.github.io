@@ -63,16 +63,20 @@
           focused on advancing the IETF’s <a
             href="https://datatracker.ietf.org/group/moq/about/"
             target="_blank"
-            rel="noopener noreferrer">MOQ</a
+            rel="noopener noreferrer"
           >
+            MOQ
+          </a>
           and
           <a
             href="https://datatracker.ietf.org/group/quic/about/"
             target="_blank"
-            rel="noopener noreferrer">QUIC</a
-          > standards through the development of high-performance, open-source, application-level
-          software. Our mission is to deliver practical software and implementations
-          that enable the next generation of media transport.
+            rel="noopener noreferrer"
+          >
+            QUIC
+          </a> standards through the development of high-performance, open-source,
+          application-level software. Our mission is to deliver practical software
+          and implementations that enable the next generation of media transport.
         </Text>
       </div>
 

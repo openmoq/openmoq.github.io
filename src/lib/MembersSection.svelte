@@ -18,7 +18,7 @@
   let { title, members }: Props = $props();
 
   const sortedMembers = $derived(
-    members.sort((a, b) => a.name.localeCompare(b.name))
+    members.sort((a, b) => a.name.localeCompare(b.name)),
   );
 </script>
 

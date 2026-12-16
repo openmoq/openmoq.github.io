@@ -1,12 +1,12 @@
 <script lang="ts">
   interface Props {
-    color: 'dark' | 'light';
+    color: "dark" | "light";
   }
 
-  let { color = 'dark' } = $props();
+  let { color = "dark" } = $props();
 </script>
 
-<hr class={['divider', color]} />
+<hr class={["divider", color]} />
 
 <style>
   .divider {

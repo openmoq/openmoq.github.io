@@ -29,9 +29,9 @@
   </Text>
   <Button href={resolve("/")}>
     <span class="buttonContent">
-      <span class="icon"
-        ><Icon data={anchorIcon} class="arrow" stroke="none" size="10" /></span
-      >
+      <span class="icon">
+        <Icon data={anchorIcon} class="arrow" stroke="none" size="10" />
+      </span>
       Back to homepage
     </span>
   </Button>

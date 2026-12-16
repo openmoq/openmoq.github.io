@@ -63,11 +63,14 @@
               href="https://github.com/openmoq/moqx"
               target="_blank"
               rel="noopener noreferrer"
-              class="link">moqx relay</a
-            > is on GitHub, with
-            <a href="https://openmoq.org/moqx/" rel="external" class="link"
-              >nightly performance results</a
-            >.
+              class="link"
+            >
+              moqx relay
+            </a>
+            is on GitHub, with
+            <a href="https://openmoq.org/moqx/" rel="external" class="link">
+              nightly performance results
+            </a>.
           </Text>
         </div>
 

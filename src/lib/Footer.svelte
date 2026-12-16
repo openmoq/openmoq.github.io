@@ -17,9 +17,15 @@
     <div class="row">
       <div class="column">
         <div class="content">
-          <Title level={3} color="dark" size={20} weight={500} className="mb-20"
-            >Get involved</Title
+          <Title
+            level={3}
+            color="dark"
+            size={20}
+            weight={500}
+            className="mb-20"
           >
+            Get involved
+          </Title>
           <Text
             color="dark"
             tag="p"
@@ -42,9 +48,9 @@
           </div>
 
           <div class="buttons">
-            <Button href={`mailto:${emails.membership}`} withArrow
-              >Join the initiative</Button
-            >
+            <Button href={`mailto:${emails.membership}`} withArrow>
+              Join the initiative
+            </Button>
           </div>
         </div>
       </div>

@@ -74,7 +74,12 @@
             onclick={onClose}
           >
             {#if link.icon}
-              <Icon data={link.icon} size="16" fill="none" stroke="currentColor" />
+              <Icon
+                data={link.icon}
+                size="16"
+                fill="none"
+                stroke="currentColor"
+              />
             {/if}
             {link.label}
           </a>

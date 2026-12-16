@@ -69,7 +69,9 @@
       </Text>
 
       <div class="buttons mb-80">
-        <Button href={external.demos} external withArrow>See MOQ in action</Button>
+        <Button href={external.demos} external withArrow>
+          See MOQ in action
+        </Button>
         <Button
           href={external.github}
           external
