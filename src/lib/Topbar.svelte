@@ -2,7 +2,7 @@
   import { onMount } from "svelte";
   import Container from "./Container.svelte";
 
-  import openmoq from "$images/openmoq.svg";
+  import openmoq from "#images/openmoq.svg";
   import { internal } from "./utils/routes";
   import Menu from "./Menu.svelte";
 

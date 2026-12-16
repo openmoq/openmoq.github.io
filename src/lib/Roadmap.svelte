@@ -2,8 +2,8 @@
   import { Icon } from "svelte-icon";
   import Text from "./Text.svelte";
 
-  import checkIcon from "$icons/check.svg?raw";
-  import dotsIcon from "$icons/dots.svg?raw";
+  import checkIcon from "#icons/check.svg?raw";
+  import dotsIcon from "#icons/dots.svg?raw";
 
   interface Props {
     items: readonly {
@@ -59,13 +59,13 @@
               </Text>
             </span>
           {/if}
-          <Text tag="strong" color="light" font="lexend" size={18} weight={500}
-            >{item.title}</Text
-          >
+          <Text tag="strong" color="light" font="lexend" size={18} weight={500}>
+            {item.title}
+          </Text>
         </span>
-        <Text tag="p" color="light" size={16} weight={400} opacity={0.6}
-          >{item.description}</Text
-        >
+        <Text tag="p" color="light" size={16} weight={400} opacity={0.6}>
+          {item.description}
+        </Text>
       </div>
     </li>
   {/each}

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import planetImage from '$images/planet.svg';
+  import planetImage from "#images/planet.svg";
 
   interface Props {
     size: number;
@@ -14,7 +14,7 @@
   alt="Planet"
   width={size}
   height={size}
-  class={['planet', movement && `movement-${movement}`]}
+  class={["planet", movement && `movement-${movement}`]}
 />
 
 <style>

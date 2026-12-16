@@ -5,11 +5,11 @@
   import Carousel from "./Carousel.svelte";
   import CarouselSlide from "./CarouselSlide.svelte";
 
-  import gwendalSimonImage from "$images/gwendal-simon.jpg?enhanced";
-  import michalHosnaImage from "$images/michal-hosna.jpg?enhanced";
-  import willLawImage from "$images/will-law.jpg?enhanced";
-  import cullenJenningsImage from "$images/cullen-jennings.jpg?enhanced";
-  import seanMcCarthyImage from "$images/sean-mccarthy.jpg?enhanced";
+  import gwendalSimonImage from "#images/gwendal-simon.jpg?enhanced";
+  import michalHosnaImage from "#images/michal-hosna.jpg?enhanced";
+  import willLawImage from "#images/will-law.jpg?enhanced";
+  import cullenJenningsImage from "#images/cullen-jennings.jpg?enhanced";
+  import seanMcCarthyImage from "#images/sean-mccarthy.jpg?enhanced";
 
   interface Props {
     title: string;

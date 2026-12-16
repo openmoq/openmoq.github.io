@@ -1,14 +1,14 @@
 <script lang="ts">
-  import Container from "$lib/Container.svelte";
-  import Section from "$lib/Section.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import Container from "#lib/Container.svelte";
+  import Section from "#lib/Section.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
 
-  import { inView } from "$lib/actions/useInViewAction";
+  import { inView } from "#lib/actions/useInViewAction.js";
 
-  import linesImage from "$images/lines.svg";
-  import Badge from "$lib/Badge.svelte";
-  import Padding from "$lib/Padding.svelte";
+  import linesImage from "#images/lines.svg";
+  import Badge from "#lib/Badge.svelte";
+  import Padding from "#lib/Padding.svelte";
 
   const list = [
     "Live sports data",

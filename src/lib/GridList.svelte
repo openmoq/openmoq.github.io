@@ -1,16 +1,16 @@
 <script lang="ts">
-  import type { Snippet } from 'svelte';
+  import type { Snippet } from "svelte";
 
   interface Props {
     children: Snippet;
     columns: 2 | 3 | 4;
-    height?: 'auto' | 'full';
+    height?: "auto" | "full";
   }
 
-  let { children, columns, height = 'auto' }: Props = $props();
+  let { children, columns, height = "auto" }: Props = $props();
 </script>
 
-<ul class={['list', `height-${height}`, `columns-${columns}`]}>
+<ul class={["list", `height-${height}`, `columns-${columns}`]}>
   {@render children()}
 </ul>
 

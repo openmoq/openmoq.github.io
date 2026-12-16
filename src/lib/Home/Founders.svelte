@@ -1,35 +1,35 @@
 <script lang="ts">
-  import Container from "$lib/Container.svelte";
-  import Section from "$lib/Section.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
-  import Badge from "$lib/Badge.svelte";
-  import Parallax from "$lib/Parallax.svelte";
-  import Planet from "$lib/Planet.svelte";
-  import Testimonials from "$lib/Testimonials.svelte";
+  import Container from "#lib/Container.svelte";
+  import Section from "#lib/Section.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
+  import Badge from "#lib/Badge.svelte";
+  import Parallax from "#lib/Parallax.svelte";
+  import Planet from "#lib/Planet.svelte";
+  import Testimonials from "#lib/Testimonials.svelte";
 
-  import akamaiLogo from "$logos/akamai.svg";
-  import cdn77Logo from "$logos/cdn77.svg";
-  import red5Logo from "$logos/red5.svg";
-  import Padding from "$lib/Padding.svelte";
-  import qualabsLogo from "$logos/qualabs.svg";
-  import vindralLogo from "$logos/vindral.svg";
-  import klagenfurtLogo from "$logos/klagenfurt.svg";
-  import quortexLogo from "$logos/quortex.png";
-  import MembersSection from "$lib/MembersSection.svelte";
-  import bitmovinLogo from "$logos/bitmovin.svg";
-  import wowzaLogo from "$logos/wowza.svg";
-  import youtubeLogo from "$logos/youtube.svg";
-  import ciscoLogo from "$logos/cisco.svg";
-  import pikotvLogo from "$logos/pikotv.svg";
-  import ozyeginUniversityLogo from "$logos/ozyegin-university.svg";
-  import nanoCosmosLogo from "$logos/nano-cosmos.svg";
-  import atemeLogo from "$logos/ateme.svg";
-  import ezdmrLogo from "$logos/ezdmr.svg";
-  import fishjamLogo from "$logos/fishjam.svg";
-  import mainstreamingLogo from "$logos/mainstreaming.svg";
-  import oracleLogo from "$logos/oracle.svg";
-  import netactuateLogo from "$logos/netactuate.svg";
+  import akamaiLogo from "#logos/akamai.svg";
+  import cdn77Logo from "#logos/cdn77.svg";
+  import red5Logo from "#logos/red5.svg";
+  import Padding from "#lib/Padding.svelte";
+  import qualabsLogo from "#logos/qualabs.svg";
+  import vindralLogo from "#logos/vindral.svg";
+  import klagenfurtLogo from "#logos/klagenfurt.svg";
+  import quortexLogo from "#logos/quortex.png";
+  import MembersSection from "#lib/MembersSection.svelte";
+  import bitmovinLogo from "#logos/bitmovin.svg";
+  import wowzaLogo from "#logos/wowza.svg";
+  import youtubeLogo from "#logos/youtube.svg";
+  import ciscoLogo from "#logos/cisco.svg";
+  import pikotvLogo from "#logos/pikotv.svg";
+  import ozyeginUniversityLogo from "#logos/ozyegin-university.svg";
+  import nanoCosmosLogo from "#logos/nano-cosmos.svg";
+  import atemeLogo from "#logos/ateme.svg";
+  import ezdmrLogo from "#logos/ezdmr.svg";
+  import fishjamLogo from "#logos/fishjam.svg";
+  import mainstreamingLogo from "#logos/mainstreaming.svg";
+  import oracleLogo from "#logos/oracle.svg";
+  import netactuateLogo from "#logos/netactuate.svg";
 
   const charterMembers = [
     {

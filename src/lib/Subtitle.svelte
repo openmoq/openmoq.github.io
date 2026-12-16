@@ -13,8 +13,9 @@
 
 <span class="title mb-20">
   <Dot />
-  <Title {level} color="dark" size={20} weight={500}>{@render children()}</Title
-  >
+  <Title {level} color="dark" size={20} weight={500}>
+    {@render children()}
+  </Title>
 </span>
 
 <style>

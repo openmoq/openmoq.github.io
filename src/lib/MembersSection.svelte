@@ -1,8 +1,6 @@
 <script lang="ts">
-  import Title from "$lib/Title.svelte";
-  import Dot from "$lib/Dot.svelte";
-  import GridList from "$lib/GridList.svelte";
-  import GridListItem from "$lib/GridListItem.svelte";
+  import Title from "#lib/Title.svelte";
+  import Dot from "#lib/Dot.svelte";
 
   interface Props {
     title: string;
@@ -18,7 +16,7 @@
   let { title, members }: Props = $props();
 
   const sortedMembers = $derived(
-    members.sort((a, b) => a.name.localeCompare(b.name))
+    members.sort((a, b) => a.name.localeCompare(b.name)),
   );
 </script>
 

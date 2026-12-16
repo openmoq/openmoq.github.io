@@ -2,7 +2,7 @@
   import type { Snippet } from "svelte";
   import { Icon } from "svelte-icon";
 
-  import anchorIcon from "$icons/anchor.svg?raw";
+  import anchorIcon from "#icons/anchor.svg?raw";
   import { handleLinkClick } from "./utils/handleLinkClick";
 
   type Props = {
@@ -42,15 +42,15 @@
 
 {#snippet buttonContent()}
   {#if icon}
-    <span class="icon"
-      ><Icon data={icon} size="16" fill="none" stroke="currentColor" /></span
-    >
+    <span class="icon">
+      <Icon data={icon} size="16" fill="none" stroke="currentColor" />
+    </span>
   {/if}
   <span>{@render children()}</span>
   {#if withArrow}
-    <span class="arrow"
-      ><Icon data={anchorIcon} class="arrow" stroke="none" size="10" /></span
-    >
+    <span class="arrow">
+      <Icon data={anchorIcon} class="arrow" stroke="none" size="10" />
+    </span>
   {/if}
 {/snippet}
 

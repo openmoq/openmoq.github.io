@@ -1,16 +1,16 @@
 <script lang="ts">
-  import Container from "$lib/Container.svelte";
-  import Section from "$lib/Section.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import Container from "#lib/Container.svelte";
+  import Section from "#lib/Section.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
 
-  import githubIcon from "$icons/github-outline.svg?raw";
-  import Button from "$lib/Button.svelte";
-  import GridList from "$lib/GridList.svelte";
-  import GridListItem from "$lib/GridListItem.svelte";
-  import Subtitle from "$lib/Subtitle.svelte";
-  import Padding from "$lib/Padding.svelte";
-  import { external } from "$lib/utils/routes";
+  import githubIcon from "#icons/github-outline.svg?raw";
+  import Button from "#lib/Button.svelte";
+  import GridList from "#lib/GridList.svelte";
+  import GridListItem from "#lib/GridListItem.svelte";
+  import Subtitle from "#lib/Subtitle.svelte";
+  import Padding from "#lib/Padding.svelte";
+  import { external } from "#lib/utils/routes.js";
 
   const benefits = [
     {
@@ -69,7 +69,9 @@
       </Text>
 
       <div class="buttons mb-80">
-        <Button href={external.demos} external withArrow>See MOQ in action</Button>
+        <Button href={external.demos} external withArrow>
+          See MOQ in action
+        </Button>
         <Button
           href={external.github}
           external

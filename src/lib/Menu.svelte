@@ -2,9 +2,9 @@
   import { handleLinkClick } from "./utils/handleLinkClick";
   import { external, getInternalHref, internal } from "./utils/routes";
 
-  import hamburgerIcon from "$icons/hanburger.svg?raw";
-  import menuCloseIcon from "$icons/menu-close.svg?raw";
-  import githubIcon from "$icons/github-outline.svg?raw";
+  import hamburgerIcon from "#icons/hanburger.svg?raw";
+  import menuCloseIcon from "#icons/menu-close.svg?raw";
+  import githubIcon from "#icons/github-outline.svg?raw";
   import { Icon } from "svelte-icon";
 
   const links = [
@@ -74,7 +74,12 @@
             onclick={onClose}
           >
             {#if link.icon}
-              <Icon data={link.icon} size="16" fill="none" stroke="currentColor" />
+              <Icon
+                data={link.icon}
+                size="16"
+                fill="none"
+                stroke="currentColor"
+              />
             {/if}
             {link.label}
           </a>
