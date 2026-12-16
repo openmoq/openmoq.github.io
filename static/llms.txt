@@ -1,0 +1,28 @@
+# OpenMOQ
+
+> The OpenMOQ Software Consortium develops open-source software for Media over QUIC Transport (MoQT), an IETF draft standard. Its relay server is moqx.
+
+moqx is a C++ relay server for MoQT, released under the Apache 2.0 license. It sends each published object to every subscriber, caches recent objects, and links with other relays into one network. It runs over QUIC, WebTransport and QMux over TCP. The configuration reference lists the MoQT drafts it supports. moqx is not related to the Elixir package of the same name on Hex.
+
+## moqx
+
+- [Repository](https://github.com/openmoq/moqx): source code, releases and issues
+- [README](https://raw.githubusercontent.com/openmoq/moqx/main/README.md): features, architecture and a container quick start
+- [Running](https://raw.githubusercontent.com/openmoq/moqx/main/RUNNING.md): command line, container image, health check and diagnosing issues
+- [Configuration reference](https://raw.githubusercontent.com/openmoq/moqx/main/docs/config.md): every config field, the supported MoQT drafts, authentication and the admin HTTP API
+- [Config JSON Schema](https://raw.githubusercontent.com/openmoq/moqx/main/config.schema.json): machine-readable description of the config file
+- [Example config](https://raw.githubusercontent.com/openmoq/moqx/main/config.example.yaml): annotated starting point
+- [Metrics](https://raw.githubusercontent.com/openmoq/moqx/main/docs/metrics.md): Prometheus metrics for the relay and for each track
+- [Logging](https://raw.githubusercontent.com/openmoq/moqx/main/docs/logging.md): log categories, levels and outputs
+- [Tuning](https://raw.githubusercontent.com/openmoq/moqx/main/docs/tuning.md): host and relay settings for high load
+- [MoQ Cluster](https://raw.githubusercontent.com/openmoq/moqx/main/docs/moq-cluster.md): running several relays as a mesh
+- [moq-fabric](https://raw.githubusercontent.com/openmoq/moqx/main/docs/moq-fabric.md): connecting relays through moq-fabric instead of MoQ Cluster
+- [Building](https://raw.githubusercontent.com/openmoq/moqx/main/BUILD.md): building from source
+- [AGENTS.md](https://raw.githubusercontent.com/openmoq/moqx/main/AGENTS.md): instructions for coding agents working in the repository
+- [Performance results](https://openmoq.org/moqx/): nightly benchmark dashboard
+
+## OpenMOQ
+
+- [Home page](https://openmoq.org/): the consortium, its members and its roadmap
+- [GitHub organization](https://github.com/openmoq): all OpenMOQ projects
+- [Contact](https://openmoq.org/contact): how to reach the consortium
