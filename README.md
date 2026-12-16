@@ -19,7 +19,7 @@ This website is built with modern web technologies:
 
 ### Prerequisites
 
-- Node.js (version 18 or higher)
+- Node.js 22.17+ or 24+ (CI uses 24)
 - npm, pnpm, or yarn
 
 ### Installation
