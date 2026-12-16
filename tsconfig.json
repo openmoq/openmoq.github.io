@@ -16,7 +16,4 @@
   "exclude": ["build"]
   // Path aliases are subpath imports, declared in the "imports" field of package.json
   // https://svelte.dev/docs/kit/$lib
-  //
-  // To make changes to top-level options such as include and exclude, we recommend extending
-  // the generated config; see https://svelte.dev/docs/kit/configuration#typescript
 }
