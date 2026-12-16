@@ -1,13 +1,13 @@
 <script lang="ts">
-  import Footer from "$lib/Footer.svelte";
-  import Meta from "$lib/Meta.svelte";
-  import Topbar from "$lib/Topbar.svelte";
+  import Footer from "#lib/Footer.svelte";
+  import Meta from "#lib/Meta.svelte";
+  import Topbar from "#lib/Topbar.svelte";
 
-  import favicon96x96 from "$assets/favicon-96x96.png";
-  import faviconSvg from "$assets/favicon.svg";
-  import favicon from "$assets/favicon.ico";
-  import appleTouchIcon from "$assets/apple-touch-icon.png";
-  import siteWebmanifest from "$assets/site.webmanifest";
+  import favicon96x96 from "#assets/favicon-96x96.png";
+  import faviconSvg from "#assets/favicon.svg";
+  import favicon from "#assets/favicon.ico";
+  import appleTouchIcon from "#assets/apple-touch-icon.png";
+  import siteWebmanifest from "#assets/site.webmanifest";
 
   let { children } = $props();
 </script>

@@ -2,8 +2,8 @@
   import { Icon } from "svelte-icon";
   import Text from "./Text.svelte";
 
-  import checkIcon from "$icons/check.svg?raw";
-  import dotsIcon from "$icons/dots.svg?raw";
+  import checkIcon from "#icons/check.svg?raw";
+  import dotsIcon from "#icons/dots.svg?raw";
 
   interface Props {
     items: readonly {

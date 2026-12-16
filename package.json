@@ -3,6 +3,14 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*",
+    "#assets/*": "./src/assets/*",
+    "#images/*": "./src/images/*",
+    "#icons/*": "./src/icons/*",
+    "#logos/*": "./src/logos/*"
+  },
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",

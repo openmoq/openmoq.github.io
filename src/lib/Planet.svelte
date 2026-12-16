@@ -1,5 +1,5 @@
 <script lang="ts">
-  import planetImage from '$images/planet.svg';
+  import planetImage from '#images/planet.svg';
 
   interface Props {
     size: number;

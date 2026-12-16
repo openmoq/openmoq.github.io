@@ -1,12 +1,12 @@
 <script lang="ts">
-  import Badge from "$lib/Badge.svelte";
-  import Container from "$lib/Container.svelte";
-  import GridList from "$lib/GridList.svelte";
-  import GridListItem from "$lib/GridListItem.svelte";
-  import Section from "$lib/Section.svelte";
-  import Subtitle from "$lib/Subtitle.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import Badge from "#lib/Badge.svelte";
+  import Container from "#lib/Container.svelte";
+  import GridList from "#lib/GridList.svelte";
+  import GridListItem from "#lib/GridListItem.svelte";
+  import Section from "#lib/Section.svelte";
+  import Subtitle from "#lib/Subtitle.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
 
   const foundationData = [
     {

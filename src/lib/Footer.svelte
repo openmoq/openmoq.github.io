@@ -9,7 +9,7 @@
   import Title from "./Title.svelte";
   import { emails, external } from "./utils/routes";
 
-  // import githubIcon from '$icons/github.svg?raw';
+  // import githubIcon from '#icons/github.svg?raw';
 </script>
 
 <footer class="footer">

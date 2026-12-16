@@ -1,10 +1,10 @@
 <script lang="ts">
-  import Title from "$lib/Title.svelte";
+  import Title from "#lib/Title.svelte";
   import { Icon } from "svelte-icon";
 
-  import anchorIcon from "$icons/anchor.svg?raw";
-  import Text from "$lib/Text.svelte";
-  import { emails } from "$lib/utils/routes";
+  import anchorIcon from "#icons/anchor.svg?raw";
+  import Text from "#lib/Text.svelte";
+  import { emails } from "#lib/utils/routes.js";
 
   const data = [
     {

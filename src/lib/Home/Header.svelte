@@ -1,15 +1,15 @@
 <script lang="ts">
-  import Button from "$lib/Button.svelte";
-  import Container from "$lib/Container.svelte";
-  import Dot from "$lib/Dot.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import Button from "#lib/Button.svelte";
+  import Container from "#lib/Container.svelte";
+  import Dot from "#lib/Dot.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
 
-  import headerImage from "$images/header-bg.jpg?enhanced";
-  import Parallax from "$lib/Parallax.svelte";
-  import Planet from "$lib/Planet.svelte";
-  import { external } from "$lib/utils/routes";
-  import Padding from "$lib/Padding.svelte";
+  import headerImage from "#images/header-bg.jpg?enhanced";
+  import Parallax from "#lib/Parallax.svelte";
+  import Planet from "#lib/Planet.svelte";
+  import { external } from "#lib/utils/routes.js";
+  import Padding from "#lib/Padding.svelte";
 
   const list = ["Ingest", "Relay", "Playback"];
 </script>

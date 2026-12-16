@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from "$app/state";
 
-  import ogImage from "$assets/og.png";
+  import ogImage from "#assets/og.png";
 
   interface Props {
     title?: string;

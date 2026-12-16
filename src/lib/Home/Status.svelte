@@ -1,13 +1,13 @@
 <script lang="ts">
-  import Container from "$lib/Container.svelte";
-  import Section from "$lib/Section.svelte";
-  import Roadmap from "$lib/Roadmap.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import Container from "#lib/Container.svelte";
+  import Section from "#lib/Section.svelte";
+  import Roadmap from "#lib/Roadmap.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
 
-  import linesImage from "$images/lines-2.svg";
-  import Padding from "$lib/Padding.svelte";
-  import Parallax from "$lib/Parallax.svelte";
+  import linesImage from "#images/lines-2.svg";
+  import Padding from "#lib/Padding.svelte";
+  import Parallax from "#lib/Parallax.svelte";
 
   const roadmap = [
     {

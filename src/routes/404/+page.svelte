@@ -1,14 +1,14 @@
 <script>
   import { Icon } from "svelte-icon";
 
-  import Button from "$lib/Button.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import Button from "#lib/Button.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
 
-  import anchorIcon from "$icons/anchor.svg?raw";
-  import dotsImage from "$images/dots-2.svg";
+  import anchorIcon from "#icons/anchor.svg?raw";
+  import dotsImage from "#images/dots-2.svg";
   import { resolve } from "$app/paths";
-  import Meta from "$lib/Meta.svelte";
+  import Meta from "#lib/Meta.svelte";
 </script>
 
 <Meta title="Page not found" />

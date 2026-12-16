@@ -11,14 +11,7 @@ export default defineConfig({
       preprocess: vitePreprocess(),
       adapter: adapter({
         pages: 'build',
-      }),
-      alias: {
-        $lib: './src/lib',
-        $assets: './src/assets',
-        $images: './src/images',
-        $icons: './src/icons',
-        $logos: './src/logos'
-      }
+      })
     })
   ]
 });

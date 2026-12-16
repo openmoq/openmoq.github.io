@@ -1,14 +1,14 @@
 <script lang="ts">
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
 
-  import systemIcon from "$icons/system.svg";
-  import brainIcon from "$icons/brain.svg";
-  import teamIcon from "$icons/team.svg";
-  import scenarioIcon from "$icons/scenario.svg";
-  import marketIcon from "$icons/market.svg";
-  import Padding from "$lib/Padding.svelte";
-  import LinesSection from "$lib/LinesSection.svelte";
+  import systemIcon from "#icons/system.svg";
+  import brainIcon from "#icons/brain.svg";
+  import teamIcon from "#icons/team.svg";
+  import scenarioIcon from "#icons/scenario.svg";
+  import marketIcon from "#icons/market.svg";
+  import Padding from "#lib/Padding.svelte";
+  import LinesSection from "#lib/LinesSection.svelte";
 
   const list = [
     {

@@ -1,8 +1,8 @@
 <script lang="ts">
-  import LinesSection from "$lib/LinesSection.svelte";
-  import Padding from "$lib/Padding.svelte";
-  import Text from "$lib/Text.svelte";
-  import Title from "$lib/Title.svelte";
+  import LinesSection from "#lib/LinesSection.svelte";
+  import Padding from "#lib/Padding.svelte";
+  import Text from "#lib/Text.svelte";
+  import Title from "#lib/Title.svelte";
   import ContactBoxes from "./ContactBoxes.svelte";
 </script>
 
